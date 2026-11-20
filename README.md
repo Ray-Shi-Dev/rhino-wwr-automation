@@ -1,5 +1,7 @@
 # Automated WWR (Window-to-Wall Ratio) Extractor for Rhino3D
 
+> Project write-up with the method and results: **[ray-shi-dev.github.io/work/rhino-wwr-automation](https://ray-shi-dev.github.io/work/rhino-wwr-automation/)**
+
 A Python tool for Rhino that automates the extraction of Window-to-Wall Ratios directly from complex 3D thermal massing models. Designed to accelerate Window-to-Wall Ratio Estimation and green building certification workflows (such as LEED and EEWH) by replacing manual geometric calculations with a fault-tolerant parsing algorithm.
 
 ## 🚀 The Problem
